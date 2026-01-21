@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍟 Controle de Salgados - Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #4e54c8;
+            --secondary: #8f94fb;
+            --success: #28a745;
+            --danger: #dc3545;
+            --warning: #ffc107;
+            --light: #f8f9fa;
+            --dark: #343a40;
+        }
+        
+        body {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .login-container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            overflow: hidden;
+            max-width: 1000px;
+            width: 100%;
+        }
+        
+        .login-left {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .login-right {
+            padding: 50px;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .form-control {
+            border-radius: 10px;
+            padding: 12px 20px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s;
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 0.2rem rgba(78, 84, 200, 0.25);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border: none;
+            border-radius: 10px;
+            padding: 12px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .nav-tabs .nav-link {
+            border: none;
+            color: #666;
+            font-weight: 500;
+        }
+        
+        .nav-tabs .nav-link.active {
+            color: var(--primary);
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .feature-icon {
+            background: rgba(255,255,255,0.2);
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .login-left {
+                padding: 30px;
+            }
+            .login-right {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="login-container">
+            <div class="row g-0">
+                <!-- Lado Esquerdo: Apresentação -->
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="login-left">
+                        <div class="text-center mb-5">
+                            <div class="logo">
+                                <i class="fas fa-cookie-bite"></i>
+                            </div>
+                            <h1>Controle de Salgados</h1>
+                            <p class="lead">Gerencie seus gastos, vendas e lucros de forma simples</p>
+                        </div>
+                        
+                        <div class="features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div>
+                                    <h5>Controle Financeiro</h5>
+                                    <p class="mb-0">Acompanhe gastos e vendas em tempo real</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <div>
+                                    <h5>Cálculo Automático</h5>
+                                    <p class="mb-0">Lucro calculado automaticamente</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div>
+                                    <h5>Acesso Multiplataforma</h5>
+                                    <p class="mb-0">Acesse de qualquer dispositivo</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div>
+                                    <h5>Segurança Total</h5>
+                                    <p class="mb-0">Seus dados protegidos e privados</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-5 text-center">
+                            <p class="mb-0">
+                                <i class="fas fa-sync-alt me-2"></i>
+                                Dados sincronizados na nuvem
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lado Direito: Formulários -->
+                <div class="col-lg-6">
+                    <div class="login-right">
+                        <div class="text-center mb-4 d-lg-none">
+                            <div class="logo text-primary">
+                                <i class="fas fa-cookie-bite"></i>
+                            </div>
+                            <h3>Controle de Salgados</h3>
+                        </div>
+                        
+                        <ul class="nav nav-tabs nav-justified mb-4" id="authTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button">
+                                    <i class="fas fa-sign-in-alt me-2"></i>Entrar
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register" type="button">
+                                    <i class="fas fa-user-plus me-2"></i>Cadastrar
+                                </button>
+                            </li>
+                        </ul>
+                        
+                        <div class="tab-content" id="authTabContent">
+                            <!-- Login -->
+                            <div class="tab-pane fade show active" id="login" role="tabpanel">
+                                <form id="loginForm">
+                                    <div class="mb-3">
+                                        <label for="loginEmail" class="form-label">E-mail</label>
+                                        <input type="email" class="form-control" id="loginEmail" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="loginPassword" class="form-label">Senha</label>
+                                        <input type="password" class="form-control" id="loginPassword" required>
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="rememberMe">
+                                        <label class="form-check-label" for="rememberMe">Lembrar-me</label>
+                                        <a href="#" class="float-end text-decoration-none">Esqueci a senha</a>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">
+                                        <i class="fas fa-sign-in-alt me-2"></i>Entrar
+                                    </button>
+                                </form>
+                                
+                                <div class="text-center mt-4">
+                                    <p class="mb-0">Ou entre com:</p>
+                                    <div class="d-flex justify-content-center gap-3 mt-2">
+                                        <button class="btn btn-outline-primary">
+                                            <i class="fab fa-google"></i> Google
+                                        </button>
+                                        <button class="btn btn-outline-dark">
+                                            <i class="fab fa-github"></i> GitHub
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Cadastro -->
+                            <div class="tab-pane fade" id="register" role="tabpanel">
+                                <form id="registerForm">
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="registerNome" class="form-label">Nome Completo</label>
+                                            <input type="text" class="form-control" id="registerNome" required>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="registerTelefone" class="form-label">Telefone</label>
+                                            <input type="tel" class="form-control" id="registerTelefone">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mb-3">
+                                        <label for="registerEmail" class="form-label">E-mail</label>
+                                        <input type="email" class="form-control" id="registerEmail" required>
+                                    </div>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="registerPassword" class="form-label">Senha</label>
+                                            <input type="password" class="form-control" id="registerPassword" required>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="registerConfirmPassword" class="form-label">Confirmar Senha</label>
+                                            <input type="password" class="form-control" id="registerConfirmPassword" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mb-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="terms" required>
+                                            <label class="form-check-label" for="terms">
+                                                Aceito os <a href="#" class="text-decoration-none">Termos de Uso</a> e <a href="#" class="text-decoration-none">Política de Privacidade</a>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn-primary w-100">
+                                        <i class="fas fa-user-plus me-2"></i>Criar Conta
+                                    </button>
+                                </form>
+                                
+                                <div class="mt-3 text-center">
+                                    <p class="small text-muted mb-0">
+                                        <i class="fas fa-lock me-1"></i>
+                                        Seus dados estão protegidos e serão usados apenas para o sistema
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Supabase -->
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <!-- Nosso código -->
+    <script src="auth.js"></script>
+</body>
+</html>
